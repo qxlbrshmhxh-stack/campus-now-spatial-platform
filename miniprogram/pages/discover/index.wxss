@@ -1,0 +1,7 @@
+.filters { display: flex; flex-wrap: wrap; gap: 8rpx; margin-bottom: 18rpx; }
+.filters button { margin: 0; line-height: 2.1; padding: 0 16rpx; font-size: 24rpx; color: #1c352b; background: white; }
+.filters .selected, .map .marker { color: white; background: #245540; }
+.map { position: relative; aspect-ratio: 800 / 460; border-radius: 16rpx; overflow: hidden; background-color: #dce9d6; background-image: repeating-linear-gradient(0deg, transparent 0 44rpx, #c5d8c1 44rpx 45rpx), repeating-linear-gradient(90deg, transparent 0 44rpx, #c5d8c1 44rpx 45rpx); }
+.north { position: absolute; top: 16rpx; right: 20rpx; font-weight: 700; }
+.walk { position: absolute; top: 46%; left: 8%; width: 84%; padding-left: 8rpx; border-radius: 10rpx; background: #f7f3e8; font-size: 22rpx; }
+.map .marker { position: absolute; transform: translate(-50%, -50%); width: 52rpx; height: 52rpx; border: 2rpx solid white; border-radius: 50%; font-size: 21rpx; line-height: 48rpx; padding: 0; }

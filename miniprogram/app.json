@@ -1,0 +1,9 @@
+{
+  "pages": ["pages/discover/index", "pages/place/index"],
+  "window": {
+    "navigationBarTitleText": "Campus Now · Demo",
+    "navigationBarBackgroundColor": "#17392b",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f7f8f2"
+  }
+}

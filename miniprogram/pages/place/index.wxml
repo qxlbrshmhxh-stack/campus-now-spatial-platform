@@ -1,0 +1,21 @@
+<view class="shell">
+  <view wx:if="{{loading}}" class="note">Loading place…</view>
+  <view wx:elif="{{error}}" class="note">The place is unavailable from the local demo API.</view>
+  <block wx:else>
+    <view class="kicker">{{place.category}} · {{place.zone}}</view>
+    <view class="title">{{place.name}}</view>
+    <view class="note">{{place.description}}</view>
+    <view class="panel">
+      <view class="name">Place information</view>
+      <view class="note">{{place.access}}</view>
+      <view class="note">Local grid · {{place.x}} m east, {{place.y}} m north</view>
+    </view>
+    <view wx:if="{{records.length}}" class="name">At this place</view>
+    <view wx:for="{{records}}" wx:key="id" class="panel">
+      <view class="kicker">{{item.category}}</view>
+      <view class="name">{{item.title}}</view>
+      <view class="note">{{item.time}} · {{item.host}}</view>
+      <view>{{item.description}}</view>
+    </view>
+  </block>
+</view>

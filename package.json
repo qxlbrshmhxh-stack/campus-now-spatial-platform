@@ -1,0 +1,13 @@
+{
+  "name": "campus-now-portfolio-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A synthetic campus spatial services portfolio demonstration",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node demo-backend/server.cjs",
+    "check": "node tests/check.cjs",
+    "test": "node --test tests/demo.test.cjs",
+    "test:browser": "node tests/browser.cjs"
+  }
+}

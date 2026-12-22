@@ -1,0 +1,22 @@
+<view class="shell">
+  <view class="kicker">PORTFOLIO DEMO · ALDER CAMPUS</view>
+  <view class="title">Explore Alder Campus</view>
+  <view class="note">Fictional geography and example records</view>
+  <view wx:if="{{loading}}" class="note">Loading places…</view>
+  <view wx:elif="{{error}}" class="note">Start the local demo API and reopen this page.</view>
+  <block wx:else>
+    <view class="filters">
+      <button wx:for="{{filters}}" wx:key="*this" class="{{category === item ? 'selected' : ''}}" bindtap="filter" data-category="{{item}}">{{item || 'All places'}}</button>
+    </view>
+    <view class="map">
+      <view class="north">N ↑</view>
+      <view class="walk">Central Walk</view>
+      <button wx:for="{{places}}" wx:key="id" class="marker" aria-label="{{item.name}}" data-marker-id="{{item.markerId}}" bindtap="selectPlace" style="left:{{item.left}}%;top:{{item.top}}%;">{{item.number}}</button>
+    </view>
+    <view class="note">Local grid in metres · north up</view>
+    <view wx:for="{{places}}" wx:key="id" class="panel" role="button" aria-label="{{item.name}}" bindtap="selectPlace" data-marker-id="{{item.markerId}}">
+      <view class="name">{{item.number}} · {{item.name}}</view>
+      <view class="note">{{item.zone}} · {{item.category}}</view>
+    </view>
+  </block>
+</view>

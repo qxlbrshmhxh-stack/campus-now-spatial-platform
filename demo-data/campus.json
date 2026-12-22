@@ -1,0 +1,23 @@
+{
+  "campus": {
+    "name": "Alder Campus",
+    "coordinateSystem": "Fictional local grid in metres",
+    "width": 800,
+    "height": 460,
+    "origin": "South-west corner"
+  },
+  "places": [
+    {"id":"library-steps","markerId":101,"name":"Library Steps","zone":"Central Walk","category":"Photography","x":363,"y":288,"description":"A wide staircase beside the reading rooms. Its open landing makes a recognisable meeting point for small groups.","access":"Step-free access via the east side of the library."},
+    {"id":"east-courtyard","markerId":102,"name":"East Courtyard","zone":"East Quarter","category":"Meet-up","x":588,"y":203,"description":"A sheltered courtyard with seating between two teaching buildings.","access":"Level approach from the east walkway."},
+    {"id":"garden-pavilion","markerId":103,"name":"Garden Pavilion","zone":"North Garden","category":"Photography","x":234,"y":372,"description":"A small open pavilion facing the north garden. The roof gives a sheltered spot for a group portrait.","access":"Reached by the level path along the garden edge."},
+    {"id":"union-desk","markerId":104,"name":"Union Desk","zone":"South Gate","category":"Campus service","x":415,"y":91,"description":"A shared handover point near the entrance to the students’ union.","access":"Ground-floor entrance from the main walk."}
+  ],
+  "activities": [
+    {"id":"photo-walk","placeId":"library-steps","title":"After-class photo walk","category":"Photography","host":"Demo Student A","time":"Tuesday · 16:30","description":"Meet on the landing for a short walk around the teaching quarter."},
+    {"id":"sketch-circle","placeId":"east-courtyard","title":"Courtyard sketch circle","category":"Meet-up","host":"Demo Student B","time":"Thursday · 12:15","description":"Bring a sketchbook for a half-hour session near the covered seating."}
+  ],
+  "services": [
+    {"id":"portrait","placeId":"garden-pavilion","title":"Campus portrait session","category":"Photography booking","host":"Demo Student C","time":"Friday · 15:00","description":"A sample portrait enquiry with the pavilion as its meeting point."},
+    {"id":"collection","placeId":"union-desk","title":"Society materials collection","category":"Campus errand","host":"Demo Student D","time":"Wednesday · 17:00","description":"An example handover for a small package at a shared campus facility."}
+  ]
+}
